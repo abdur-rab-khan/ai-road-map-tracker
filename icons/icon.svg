@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Base Rounded Square -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="#181a1f" stroke="#333842" stroke-width="12"/>
+
+  <!-- Inactive Graph Edges -->
+  <line x1="140" y1="364" x2="268" y2="364" stroke="#333842" stroke-width="16" stroke-linecap="round"/>
+  <line x1="268" y1="364" x2="256" y2="256" stroke="#333842" stroke-width="16" stroke-linecap="round"/>
+  <line x1="140" y1="228" x2="244" y2="148" stroke="#333842" stroke-width="16" stroke-linecap="round"/>
+  <line x1="244" y1="148" x2="368" y2="148" stroke="#333842" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- Active Learning Path -->
+  <line x1="140" y1="364" x2="140" y2="228" stroke="#98c379" stroke-width="18" stroke-linecap="round"/>
+  <line x1="140" y1="364" x2="256" y2="256" stroke="#61afef" stroke-width="18" stroke-linecap="round"/>
+  <line x1="256" y1="256" x2="368" y2="148" stroke="#61afef" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Inactive Branch Nodes -->
+  <circle cx="268" cy="364" r="20" fill="#282c34" stroke="#333842" stroke-width="10"/>
+  <circle cx="244" cy="148" r="20" fill="#282c34" stroke="#333842" stroke-width="10"/>
+
+  <!-- Completed Nodes -->
+  <circle cx="140" cy="364" r="28" fill="#98c379"/>
+  <circle cx="140" cy="228" r="24" fill="#98c379"/>
+
+  <!-- Active Focus Node with Crisp Outer Ring -->
+  <circle cx="256" cy="256" r="46" fill="#181a1f" stroke="#61afef" stroke-width="10"/>
+  <circle cx="256" cy="256" r="26" fill="#61afef"/>
+
+  <!-- AI Apex Node -->
+  <rect x="334" y="114" width="68" height="68" rx="20" fill="#c678dd"/>
+  <circle cx="368" cy="148" r="12" fill="#181a1f"/>
+</svg>
